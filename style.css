@@ -1,0 +1,201 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Body background */
+body {
+    background-color: black;
+    color: white;
+}
+
+/* instagram section */
+.instagram {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;   /* 🔥 FIX */
+}
+
+/* Left bar */
+.left_bar {
+    width: 20%;
+    height: 100vh;
+    border-right: 1px solid #504949;
+}
+
+/* Logo */
+#logo {
+    font-family: "Lobster", cursive;
+    font-size: 29px;
+}
+
+.left_bar .items {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    font-size: 16px;
+    margin: 6px;
+}
+
+.left_bar .items .material-symbols-outlined {
+    margin-right: 12px;
+}
+
+/* Post */
+.post {
+    width: 55%;
+    margin: 20px 0;
+}
+
+/* Story items */
+.post .story .items {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    font-size: 12px;
+    font-weight: 200;
+}
+
+/* Story container */
+.post .story {
+    display: flex;
+    gap: 15px;
+    padding: 10px;
+    overflow-x: auto;
+    align-items: flex-start;
+}
+
+/* Profile */
+.post .story .items .profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* Story border */
+.post .story .items .profile .img {
+    background: conic-gradient(#feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5, #feda75);
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* Image */
+.post .story .items .profile .img img {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    padding: 3px;
+}
+
+/* MAIN POST FIX */
+.post .main_post {
+    height: 80vh;
+    width: 70%;     /* 🔥 FIX */
+    margin: 0;       /* 🔥 FIX */
+}
+
+.post .main_post .profile {
+    margin: 10px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+.post .main_post .profile img {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    padding: 2px;
+    box-sizing: border-box;
+    display: inline-block;  /* 🔥 typo fix */
+    background: conic-gradient(#feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5, #feda75);
+}
+
+.post .main_post .img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.post .main_post .img img {
+    height: auto;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.post .main_post .engagement {
+    margin: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.post .main_post .engagement .material-symbols-outlined {
+    font-size: 1.8rem;
+}
+
+.post .main_post .engagement .left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Suggestion section right side fix */
+.suggestion_section {
+    width: 25%;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    align-self: flex-start;   /* 🔥 FIX */
+}
+
+/* Individual suggestion items */
+.suggestion_section .suggestion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 10px;
+}
+
+/* Profile alignment */
+.suggestion_section .profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Profile image */
+.suggestion_section .profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Follow button */
+.suggestion_section .suggestion .follow {
+    color: blueviolet;
+    cursor: pointer;
+}
+
+/* Text color */
+.suggestion_section .suggestion .profile p {
+    color: #bcbab7;
+}
+
+/* See all */
+.suggestion_section .see {
+    color: white;
+    cursor: pointer;
+}
+
+/* Clean margin */
+.m {
+    margin: 8px 0;
+}
